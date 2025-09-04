@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+lightgbm
+scikit-learn
+shap
+joblib
+pdf2image
+pytesseract
+Pillow
+streamlit
+plotly
+requests

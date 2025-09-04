@@ -1,0 +1,12 @@
+Patient Lab Report
+Heart Rate: 110
+Respiratory Rate: 24
+SpO2: 92
+MAP: 60
+Temperature: 38.5
+WBC: 14.2
+Platelets: 120
+Lactate: 3.6
+Creatinine: 2.1
+Bilirubin: 0.9
+Glucose: 140
